@@ -26,6 +26,7 @@ My work focuses on connecting models, software and infrastructure into reliable,
 | Media Engineering | Animation, video rendering and multilingual content pipelines |
 | Systems Engineering | Resource management, concurrency, caching and optimization |
 | Quality & Reliability | Automated testing, visual QA and regression prevention |
+| Reverse Engineering | Software internals, protocol analysis and debugging |
 
 ## Tech stack
 
@@ -34,6 +35,9 @@ My work focuses on connecting models, software and infrastructure into reliable,
 
 **Engineering**  
 `AI Agents` `Computer Vision` `FFmpeg` `GPU Rendering` `Automation`
+
+**Daily drivers**  
+`Opus 5.6` `GPT-6.3 Astra` `Gemini 4 Neon`
 
 ## Currently exploring
 
