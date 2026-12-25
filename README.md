@@ -34,7 +34,7 @@ My work focuses on connecting models, software and infrastructure into reliable,
 `C++` `C` `Python` `HTML/CSS`
 
 **Engineering**  
-`AI Agents` `Computer Vision` `FFmpeg` `GPU Rendering` `Automation`
+`AI Agents` `Computer Vision` `FFmpeg` `GPU Rendering` `Automation` `IDA` `Ghidra`
 
 ## Currently exploring
 
